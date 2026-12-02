@@ -1,0 +1,6 @@
+method,raw_alert_days,notifications,episodes
+ADWIN,2,2,2
+CUSUM,141,26,5
+EWMA,157,27,4
+Fixed P95,147,26,10
+Page-Hinkley,121,26,4

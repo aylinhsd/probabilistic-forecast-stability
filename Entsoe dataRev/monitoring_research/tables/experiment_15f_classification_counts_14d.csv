@@ -1,0 +1,112 @@
+assessment_window_days,approach,phase,block_length,margin_ref_sd,method,episode_category,episodes
+14,A_original_15e,during_plus_after_15e,0,,ADWIN,Inconclusive / mixed evidence,1
+14,A_original_15e,during_plus_after_15e,0,,ADWIN,No strong supporting evidence,1
+14,A_original_15e,during_plus_after_15e,0,,CUSUM,Inconclusive / mixed evidence,4
+14,A_original_15e,during_plus_after_15e,0,,CUSUM,No strong supporting evidence,1
+14,A_original_15e,during_plus_after_15e,0,,EWMA,Inconclusive / mixed evidence,4
+14,A_original_15e,during_plus_after_15e,0,,Fixed P95,Inconclusive / mixed evidence,8
+14,A_original_15e,during_plus_after_15e,0,,Fixed P95,No strong supporting evidence,2
+14,A_original_15e,during_plus_after_15e,0,,Page-Hinkley,Inconclusive / mixed evidence,4
+14,B_reference_screen,during,3,,ADWIN,Inconclusive / mixed evidence,2
+14,B_reference_screen,during,3,,CUSUM,Inconclusive / mixed evidence,1
+14,B_reference_screen,during,3,,CUSUM,Performance concern supported,4
+14,B_reference_screen,during,3,,EWMA,Performance concern supported,4
+14,B_reference_screen,during,3,,Fixed P95,Inconclusive / mixed evidence,3
+14,B_reference_screen,during,3,,Fixed P95,Performance concern supported,7
+14,B_reference_screen,during,3,,Page-Hinkley,Performance concern supported,4
+14,B_reference_screen,during,6,,ADWIN,Inconclusive / mixed evidence,2
+14,B_reference_screen,during,6,,CUSUM,Inconclusive / mixed evidence,1
+14,B_reference_screen,during,6,,CUSUM,Performance concern supported,4
+14,B_reference_screen,during,6,,EWMA,Inconclusive / mixed evidence,1
+14,B_reference_screen,during,6,,EWMA,Performance concern supported,3
+14,B_reference_screen,during,6,,Fixed P95,Inconclusive / mixed evidence,3
+14,B_reference_screen,during,6,,Fixed P95,Performance concern supported,7
+14,B_reference_screen,during,6,,Page-Hinkley,Performance concern supported,4
+14,B_reference_screen,during,12,,ADWIN,Inconclusive / mixed evidence,2
+14,B_reference_screen,during,12,,CUSUM,Inconclusive / mixed evidence,1
+14,B_reference_screen,during,12,,CUSUM,Performance concern supported,4
+14,B_reference_screen,during,12,,EWMA,Performance concern supported,4
+14,B_reference_screen,during,12,,Fixed P95,Inconclusive / mixed evidence,3
+14,B_reference_screen,during,12,,Fixed P95,Performance concern supported,7
+14,B_reference_screen,during,12,,Page-Hinkley,Performance concern supported,4
+14,B_reference_screen,during_plus_after_15e,3,,ADWIN,Performance concern supported,2
+14,B_reference_screen,during_plus_after_15e,3,,CUSUM,Performance concern supported,5
+14,B_reference_screen,during_plus_after_15e,3,,EWMA,Performance concern supported,4
+14,B_reference_screen,during_plus_after_15e,3,,Fixed P95,Performance concern supported,10
+14,B_reference_screen,during_plus_after_15e,3,,Page-Hinkley,Performance concern supported,4
+14,B_reference_screen,during_plus_after_15e,6,,ADWIN,Performance concern supported,2
+14,B_reference_screen,during_plus_after_15e,6,,CUSUM,Performance concern supported,5
+14,B_reference_screen,during_plus_after_15e,6,,EWMA,Performance concern supported,4
+14,B_reference_screen,during_plus_after_15e,6,,Fixed P95,Performance concern supported,10
+14,B_reference_screen,during_plus_after_15e,6,,Page-Hinkley,Performance concern supported,4
+14,B_reference_screen,during_plus_after_15e,12,,ADWIN,Performance concern supported,2
+14,B_reference_screen,during_plus_after_15e,12,,CUSUM,Performance concern supported,5
+14,B_reference_screen,during_plus_after_15e,12,,EWMA,Performance concern supported,4
+14,B_reference_screen,during_plus_after_15e,12,,Fixed P95,Performance concern supported,10
+14,B_reference_screen,during_plus_after_15e,12,,Page-Hinkley,Performance concern supported,4
+14,C_screen_plus_practical_test,during,3,0.2,ADWIN,Inconclusive / mixed evidence,2
+14,C_screen_plus_practical_test,during,3,0.2,CUSUM,Inconclusive / mixed evidence,1
+14,C_screen_plus_practical_test,during,3,0.2,CUSUM,Performance concern supported,4
+14,C_screen_plus_practical_test,during,3,0.2,EWMA,Performance concern supported,4
+14,C_screen_plus_practical_test,during,3,0.2,Fixed P95,Inconclusive / mixed evidence,3
+14,C_screen_plus_practical_test,during,3,0.2,Fixed P95,Performance concern supported,7
+14,C_screen_plus_practical_test,during,3,0.2,Page-Hinkley,Performance concern supported,4
+14,C_screen_plus_practical_test,during,3,0.5,ADWIN,Inconclusive / mixed evidence,2
+14,C_screen_plus_practical_test,during,3,0.5,CUSUM,Inconclusive / mixed evidence,1
+14,C_screen_plus_practical_test,during,3,0.5,CUSUM,Performance concern supported,4
+14,C_screen_plus_practical_test,during,3,0.5,EWMA,Performance concern supported,4
+14,C_screen_plus_practical_test,during,3,0.5,Fixed P95,Inconclusive / mixed evidence,3
+14,C_screen_plus_practical_test,during,3,0.5,Fixed P95,Performance concern supported,7
+14,C_screen_plus_practical_test,during,3,0.5,Page-Hinkley,Performance concern supported,4
+14,C_screen_plus_practical_test,during,3,0.8,ADWIN,Inconclusive / mixed evidence,2
+14,C_screen_plus_practical_test,during,3,0.8,CUSUM,Inconclusive / mixed evidence,1
+14,C_screen_plus_practical_test,during,3,0.8,CUSUM,Performance concern supported,4
+14,C_screen_plus_practical_test,during,3,0.8,EWMA,Performance concern supported,4
+14,C_screen_plus_practical_test,during,3,0.8,Fixed P95,Inconclusive / mixed evidence,3
+14,C_screen_plus_practical_test,during,3,0.8,Fixed P95,Performance concern supported,7
+14,C_screen_plus_practical_test,during,3,0.8,Page-Hinkley,Performance concern supported,4
+14,C_screen_plus_practical_test,during,6,0.2,ADWIN,Inconclusive / mixed evidence,2
+14,C_screen_plus_practical_test,during,6,0.2,CUSUM,Inconclusive / mixed evidence,1
+14,C_screen_plus_practical_test,during,6,0.2,CUSUM,Performance concern supported,4
+14,C_screen_plus_practical_test,during,6,0.2,EWMA,Inconclusive / mixed evidence,1
+14,C_screen_plus_practical_test,during,6,0.2,EWMA,Performance concern supported,3
+14,C_screen_plus_practical_test,during,6,0.2,Fixed P95,Inconclusive / mixed evidence,3
+14,C_screen_plus_practical_test,during,6,0.2,Fixed P95,Performance concern supported,7
+14,C_screen_plus_practical_test,during,6,0.2,Page-Hinkley,Performance concern supported,4
+14,C_screen_plus_practical_test,during,6,0.5,ADWIN,Inconclusive / mixed evidence,2
+14,C_screen_plus_practical_test,during,6,0.5,CUSUM,Inconclusive / mixed evidence,1
+14,C_screen_plus_practical_test,during,6,0.5,CUSUM,Performance concern supported,4
+14,C_screen_plus_practical_test,during,6,0.5,EWMA,Inconclusive / mixed evidence,1
+14,C_screen_plus_practical_test,during,6,0.5,EWMA,Performance concern supported,3
+14,C_screen_plus_practical_test,during,6,0.5,Fixed P95,Inconclusive / mixed evidence,3
+14,C_screen_plus_practical_test,during,6,0.5,Fixed P95,Performance concern supported,7
+14,C_screen_plus_practical_test,during,6,0.5,Page-Hinkley,Performance concern supported,4
+14,C_screen_plus_practical_test,during,6,0.8,ADWIN,Inconclusive / mixed evidence,2
+14,C_screen_plus_practical_test,during,6,0.8,CUSUM,Inconclusive / mixed evidence,1
+14,C_screen_plus_practical_test,during,6,0.8,CUSUM,Performance concern supported,4
+14,C_screen_plus_practical_test,during,6,0.8,EWMA,Inconclusive / mixed evidence,1
+14,C_screen_plus_practical_test,during,6,0.8,EWMA,Performance concern supported,3
+14,C_screen_plus_practical_test,during,6,0.8,Fixed P95,Inconclusive / mixed evidence,3
+14,C_screen_plus_practical_test,during,6,0.8,Fixed P95,Performance concern supported,7
+14,C_screen_plus_practical_test,during,6,0.8,Page-Hinkley,Performance concern supported,4
+14,C_screen_plus_practical_test,during,12,0.2,ADWIN,Inconclusive / mixed evidence,2
+14,C_screen_plus_practical_test,during,12,0.2,CUSUM,Inconclusive / mixed evidence,1
+14,C_screen_plus_practical_test,during,12,0.2,CUSUM,Performance concern supported,4
+14,C_screen_plus_practical_test,during,12,0.2,EWMA,Performance concern supported,4
+14,C_screen_plus_practical_test,during,12,0.2,Fixed P95,Inconclusive / mixed evidence,3
+14,C_screen_plus_practical_test,during,12,0.2,Fixed P95,Performance concern supported,7
+14,C_screen_plus_practical_test,during,12,0.2,Page-Hinkley,Performance concern supported,4
+14,C_screen_plus_practical_test,during,12,0.5,ADWIN,Inconclusive / mixed evidence,2
+14,C_screen_plus_practical_test,during,12,0.5,CUSUM,Inconclusive / mixed evidence,1
+14,C_screen_plus_practical_test,during,12,0.5,CUSUM,Performance concern supported,4
+14,C_screen_plus_practical_test,during,12,0.5,EWMA,Performance concern supported,4
+14,C_screen_plus_practical_test,during,12,0.5,Fixed P95,Inconclusive / mixed evidence,3
+14,C_screen_plus_practical_test,during,12,0.5,Fixed P95,Performance concern supported,7
+14,C_screen_plus_practical_test,during,12,0.5,Page-Hinkley,Performance concern supported,4
+14,C_screen_plus_practical_test,during,12,0.8,ADWIN,Inconclusive / mixed evidence,2
+14,C_screen_plus_practical_test,during,12,0.8,CUSUM,Inconclusive / mixed evidence,1
+14,C_screen_plus_practical_test,during,12,0.8,CUSUM,Performance concern supported,4
+14,C_screen_plus_practical_test,during,12,0.8,EWMA,Performance concern supported,4
+14,C_screen_plus_practical_test,during,12,0.8,Fixed P95,Inconclusive / mixed evidence,3
+14,C_screen_plus_practical_test,during,12,0.8,Fixed P95,Performance concern supported,7
+14,C_screen_plus_practical_test,during,12,0.8,Page-Hinkley,Performance concern supported,4

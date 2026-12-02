@@ -1,0 +1,19 @@
+assessment_window_days,model,score_difficulty_summary,episodes
+7,linear,Inconclusive,16
+7,linear,No strong score evidence,2
+7,linear,Performance concern,7
+7,raw,Combined concern,10
+7,raw,No strong score evidence,6
+7,raw,Performance concern,9
+7,tercile,Combined concern,10
+7,tercile,No strong score evidence,6
+7,tercile,Performance concern,9
+14,linear,Inconclusive,17
+14,linear,No strong score evidence,1
+14,linear,Performance concern,7
+14,raw,Combined concern,10
+14,raw,No strong score evidence,6
+14,raw,Performance concern,9
+14,tercile,Combined concern,10
+14,tercile,No strong score evidence,6
+14,tercile,Performance concern,9

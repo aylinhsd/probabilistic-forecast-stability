@@ -1,0 +1,40 @@
+{
+  "domain": "Electricity price, Italy North, LEAR v3",
+  "daily_file": "../../monitoring_research/tables/experiment_15d_daily.csv",
+  "alerts_file": "../../monitoring_research/tables/experiment_15d_alerts.csv",
+  "output_root": "../../monitoring_research",
+  "reference_end": "2026-02-28",
+  "evaluation_start": "2026-03-01",
+  "episode_gap_days": 3,
+  "score_label": "CRPS (EUR/MWh, lower is better)",
+  "difficulty_label": "Observed within-day price volatility (EUR/MWh)",
+  "columns": {
+    "date": "date",
+    "score": "crps",
+    "difficulty": "observed_volatility",
+    "coverage": "coverage",
+    "width": "width"
+  },
+  "alert_columns": {
+    "date": "date",
+    "method": "method",
+    "raw_alert": "raw_alert",
+    "notification": "notification",
+    "signals": "signals"
+  },
+  "evidence": {
+    "pre_days": 14,
+    "post_days": 14,
+    "min_assessment_days": 7,
+    "min_regime_days": 15,
+    "persistent_high_fraction": 0.5,
+    "coverage_target": 0.8,
+    "coverage_deviation": 0.08,
+    "skill_loss": 0.1
+  },
+  "verified_labels_file": null,
+  "label_matching": {
+    "max_detection_delay_days": 7
+  },
+  "notification_cooldown_days": 7
+}

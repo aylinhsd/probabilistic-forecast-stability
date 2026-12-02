@@ -1,0 +1,15 @@
+{
+  "source_sha256": {
+    "/Users/aylin/Documents/FBK/codes/Entsoe dataRev/monitoring_research/tables/experiment_15d_daily.csv": "6909f39fb144134e968880a517ca2380cfecd45bfb0e16134bbac04b7eacac24",
+    "/Users/aylin/Documents/FBK/codes/Entsoe dataRev/monitoring_research/tables/experiment_15d_alerts.csv": "5a771c7b94690e56f003c710c782edb6e95d34edbd5892cb27d717f23ae4baaf"
+  },
+  "domain": "Electricity price, Italy North, LEAR v3",
+  "reference_end": "2026-02-28",
+  "evaluation_start": "2026-03-01",
+  "n_notifications": 107,
+  "n_episodes": 25,
+  "n_raw_alert_method_days": 568,
+  "notification_cooldown_days": 7,
+  "external_verified_labels": false,
+  "benchmark_supplied": false
+}

@@ -1,0 +1,6 @@
+method,Performance concern supported,Possibly difficulty-driven,No strong supporting evidence,Inconclusive / mixed evidence,total_episodes
+ADWIN,0,0,1,1,2
+CUSUM,0,0,1,4,5
+EWMA,0,0,0,4,4
+Fixed P95,0,0,2,8,10
+Page-Hinkley,0,0,0,4,4

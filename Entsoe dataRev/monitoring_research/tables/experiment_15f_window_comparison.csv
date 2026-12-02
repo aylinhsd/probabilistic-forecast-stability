@@ -1,0 +1,51 @@
+method,episode_id,approach,category_7d,category_14d,category_changed_7_vs_14
+ADWIN,ADWIN_001,B_reference_screen,Inconclusive / mixed evidence,Inconclusive / mixed evidence,False
+ADWIN,ADWIN_001,C_screen_plus_practical_test,Inconclusive / mixed evidence,Inconclusive / mixed evidence,False
+ADWIN,ADWIN_002,B_reference_screen,Inconclusive / mixed evidence,Inconclusive / mixed evidence,False
+ADWIN,ADWIN_002,C_screen_plus_practical_test,Inconclusive / mixed evidence,Inconclusive / mixed evidence,False
+CUSUM,CUSUM_001,B_reference_screen,Performance concern supported,Performance concern supported,False
+CUSUM,CUSUM_001,C_screen_plus_practical_test,Performance concern supported,Performance concern supported,False
+CUSUM,CUSUM_002,B_reference_screen,Performance concern supported,Performance concern supported,False
+CUSUM,CUSUM_002,C_screen_plus_practical_test,Performance concern supported,Performance concern supported,False
+CUSUM,CUSUM_003,B_reference_screen,Performance concern supported,Performance concern supported,False
+CUSUM,CUSUM_003,C_screen_plus_practical_test,Performance concern supported,Performance concern supported,False
+CUSUM,CUSUM_004,B_reference_screen,Inconclusive / mixed evidence,Inconclusive / mixed evidence,False
+CUSUM,CUSUM_004,C_screen_plus_practical_test,Inconclusive / mixed evidence,Inconclusive / mixed evidence,False
+CUSUM,CUSUM_005,B_reference_screen,Performance concern supported,Performance concern supported,False
+CUSUM,CUSUM_005,C_screen_plus_practical_test,Performance concern supported,Performance concern supported,False
+EWMA,EWMA_001,B_reference_screen,Performance concern supported,Performance concern supported,False
+EWMA,EWMA_001,C_screen_plus_practical_test,Performance concern supported,Performance concern supported,False
+EWMA,EWMA_002,B_reference_screen,Performance concern supported,Inconclusive / mixed evidence,True
+EWMA,EWMA_002,C_screen_plus_practical_test,Performance concern supported,Inconclusive / mixed evidence,True
+EWMA,EWMA_003,B_reference_screen,Performance concern supported,Performance concern supported,False
+EWMA,EWMA_003,C_screen_plus_practical_test,Performance concern supported,Performance concern supported,False
+EWMA,EWMA_004,B_reference_screen,Performance concern supported,Performance concern supported,False
+EWMA,EWMA_004,C_screen_plus_practical_test,Performance concern supported,Performance concern supported,False
+Fixed P95,Fixed_P95_001,B_reference_screen,Performance concern supported,Performance concern supported,False
+Fixed P95,Fixed_P95_001,C_screen_plus_practical_test,Performance concern supported,Performance concern supported,False
+Fixed P95,Fixed_P95_002,B_reference_screen,Inconclusive / mixed evidence,Inconclusive / mixed evidence,False
+Fixed P95,Fixed_P95_002,C_screen_plus_practical_test,Inconclusive / mixed evidence,Inconclusive / mixed evidence,False
+Fixed P95,Fixed_P95_003,B_reference_screen,Performance concern supported,Performance concern supported,False
+Fixed P95,Fixed_P95_003,C_screen_plus_practical_test,Performance concern supported,Performance concern supported,False
+Fixed P95,Fixed_P95_004,B_reference_screen,Performance concern supported,Performance concern supported,False
+Fixed P95,Fixed_P95_004,C_screen_plus_practical_test,Performance concern supported,Performance concern supported,False
+Fixed P95,Fixed_P95_005,B_reference_screen,Performance concern supported,Performance concern supported,False
+Fixed P95,Fixed_P95_005,C_screen_plus_practical_test,Performance concern supported,Performance concern supported,False
+Fixed P95,Fixed_P95_006,B_reference_screen,Performance concern supported,Performance concern supported,False
+Fixed P95,Fixed_P95_006,C_screen_plus_practical_test,Performance concern supported,Performance concern supported,False
+Fixed P95,Fixed_P95_007,B_reference_screen,Performance concern supported,Performance concern supported,False
+Fixed P95,Fixed_P95_007,C_screen_plus_practical_test,Performance concern supported,Performance concern supported,False
+Fixed P95,Fixed_P95_008,B_reference_screen,Inconclusive / mixed evidence,Inconclusive / mixed evidence,False
+Fixed P95,Fixed_P95_008,C_screen_plus_practical_test,Inconclusive / mixed evidence,Inconclusive / mixed evidence,False
+Fixed P95,Fixed_P95_009,B_reference_screen,Inconclusive / mixed evidence,Inconclusive / mixed evidence,False
+Fixed P95,Fixed_P95_009,C_screen_plus_practical_test,Inconclusive / mixed evidence,Inconclusive / mixed evidence,False
+Fixed P95,Fixed_P95_010,B_reference_screen,Performance concern supported,Performance concern supported,False
+Fixed P95,Fixed_P95_010,C_screen_plus_practical_test,Performance concern supported,Performance concern supported,False
+Page-Hinkley,Page-Hinkley_001,B_reference_screen,Performance concern supported,Performance concern supported,False
+Page-Hinkley,Page-Hinkley_001,C_screen_plus_practical_test,Performance concern supported,Performance concern supported,False
+Page-Hinkley,Page-Hinkley_002,B_reference_screen,Performance concern supported,Performance concern supported,False
+Page-Hinkley,Page-Hinkley_002,C_screen_plus_practical_test,Performance concern supported,Performance concern supported,False
+Page-Hinkley,Page-Hinkley_003,B_reference_screen,Performance concern supported,Performance concern supported,False
+Page-Hinkley,Page-Hinkley_003,C_screen_plus_practical_test,Performance concern supported,Performance concern supported,False
+Page-Hinkley,Page-Hinkley_004,B_reference_screen,Performance concern supported,Performance concern supported,False
+Page-Hinkley,Page-Hinkley_004,C_screen_plus_practical_test,Performance concern supported,Performance concern supported,False
